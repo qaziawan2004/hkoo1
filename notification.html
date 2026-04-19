@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Notifications UI</title>
+<style>
+    body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: #e9e4dc;
+        color: #1f1f1f;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: 20px auto;
+        padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+    }
+
+    .logo-circle {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background-color: #2f7d6d;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+    }
+
+    .nav {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        font-size: 14px;
+    }
+
+    .nav span {
+        color: #6b6b6b;
+        cursor: pointer;
+    }
+
+    .nav .active {
+        background-color: #d7efe8;
+        padding: 6px 12px;
+        border-radius: 20px;
+        color: #2f7d6d;
+        font-weight: 500;
+    }
+
+    /* Hero */
+    .hero {
+        background: linear-gradient(135deg, #1f2c2b, #2d3b3a);
+        color: white;
+        border-radius: 20px;
+        padding: 40px;
+        margin-bottom: 25px;
+    }
+
+    .hero small {
+        letter-spacing: 1px;
+        font-size: 12px;
+        color: #a8b3b1;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        margin: 10px 0;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        color: #b9c3c1;
+        font-size: 14px;
+    }
+
+    /* Feed Section */
+    .feed {
+        background: #f3efe9;
+        border-radius: 20px;
+        padding: 25px;
+    }
+
+    .feed small {
+        color: #4f7f73;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .feed h2 {
+        margin: 8px 0 20px 0;
+        font-size: 26px;
+    }
+
+    /* Card */
+    .card {
+        background: #f7f4ef;
+        border: 1px solid #e2ddd5;
+        border-radius: 14px;
+        padding: 16px 18px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+    }
+
+    .card-title {
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+
+    .card-meta {
+        font-size: 12px;
+        color: #7a7a7a;
+    }
+
+    .badge {
+        border: 1px solid #d6d1c8;
+        background: #eeeae3;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        cursor: pointer;
+    }
+
+    .badge.read {
+        background: #e4efe9;
+        color: #2f7d6d;
+        border: none;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Topbar -->
+    <div class="topbar">
+        <div class="logo">
+            <div class="logo-circle">H</div>
+            HelpHub AI
+        </div>
+        <div class="nav">
+            <span>
+                <a href="./dashboard.html">Dashboard</a></span>
+            <span>
+                <a href="./explore.html">Explore</a></span>
+            <span class="active">
+                <a href="./notification.html">Notifications</a></span>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+        <small>NOTIFICATIONS</small>
+        <h1>Stay updated on requests, helpers,<br>and trust signals.</h1>
+        <p>Track new matches, solved items, AI insights, and reputation changes in one place.</p>
+    </div>
+
+    <!-- Feed -->
+    <div class="feed">
+        <small>LIVE UPDATES</small>
+        <h2>Notification feed</h2>
+
+        <div class="card">
+            <div>
+                <div class="card-title">New helper matched to your responsive portfolio request</div>
+                <div class="card-meta">Match • 12 min ago</div>
+            </div>
+            <div class="badge">Unread</div>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-title">Your trust score increased after a solved request</div>
+                <div class="card-meta">Reputation • 1 hr ago</div>
+            </div>
+            <div class="badge">Unread</div>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-title">AI Center detected rising demand for interview prep</div>
+                <div class="card-meta">Insight • Today</div>
+            </div>
+            <div class="badge read">Read</div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f3f3;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+/* FIX: style links properly */
+.nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+}
+
+/* FIX: active state applied to link */
+.nav a.active {
+  color: #000;
+  font-weight: 600;
+}
+
+/* Hero */
+.hero {
+  margin: 35px;
+  background: #1f2a2e;
+  color: white;
+  padding: 60px;
+  border-radius: 16px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 50px;
+}
+
+.hero p {
+  color: #cfd8dc;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 0 35px 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 400px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.sidebar label {
+  display: block;
+  margin: 10px 0 5px;
+  font-size: 20px;
+  padding-bottom: 40px;
+  color:#666e66;
+}
+
+.sidebar input,
+.sidebar select {
+  width: 100%;
+  padding: 28px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  display: block;
+}
+
+/* Feed */
+.feed {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  padding: 44px;
+  border-radius: 12px;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #e0f7fa;
+}
+
+.tag.high { background: #ffe0e0; }
+.tag.medium { background: #e8f5e9; }
+.tag.low { background: #e8f5e9; }
+.tag.solved { background: #d4f8d4; }
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-desc {
+  font-size: 14px;
+  color: #666;
+  margin: 6px 0;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #777;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #eee;
+  cursor: pointer;
+}
+</style>
+
+<head>
+<meta charset="UTF-8">
+<title>HelpHub UI Fixed</title>
+</head>
+
+<body>
+
+<div class="topbar">
+  <div><b>HelpHub AI</b></div>
+
+  <div class="nav">
+    <a href="./dashboard.html">Dashboard</a>
+    <a href="./explore.html" class="active">Explore</a>
+    <a href="./leaderboard.html">Leaderboard</a>
+    <a href="./notification.html">Notifications</a>
+  </div>
+</div>
+
+<div class="hero">
+  <h1>Browse help requests with filterable <br /> community context.</h1>
+  <p>Filter by category, urgency, skills, and location to surface the best matches.</p>
+</div>
+
+<div class="container">
+
+  <div class="sidebar">
+    <small>FILTERS</small>
+    <h2>Refine the feed</h2>
+
+    <label>Category</label>
+    <select>
+      <option>All categories</option>
+    </select>
+
+    <label>Urgency</label>
+    <select>
+      <option>All urgency levels</option>
+    </select>
+
+    <label>Skills</label>
+    <input type="text" placeholder="React, Figma, GitHub">
+
+    <label>Location</label>
+    <input type="text" placeholder="Karachi, Lahore, Remote">
+  </div>
+
+  <div class="feed">
+
+    <div class="card">
+      <div class="tags">
+        <span class="tag">Web Development</span>
+        <span class="tag high">High</span>
+        <span class="tag">Open</span>
+      </div>
+      <div class="card-title">Need help making my portfolio responsive before demo day</div>
+      <div class="card-desc">
+        My HTML/CSS portfolio breaks on tablets and I need layout guidance before <br /> tomorrow evening.
+      </div>
+      <div class="card-footer">
+        <span>Sara Noor • Karachi</span>
+        <button>Open details</button>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

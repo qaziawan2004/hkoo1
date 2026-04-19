@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Helpful AI Dashboard</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f1ec;
+  color: #222;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+}
+
+.logo-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #2f7d6b;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.nav-links span {
+  margin-left: 20px;
+  color: #666;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #1f2d2a, #2c3e3a);
+  color: white;
+  padding: 40px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #cfd8d5;
+}
+
+/* Cards */
+.card-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.card small {
+  color: #888;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+/* Requests */
+.requests {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.requests h2 {
+  margin-top: 0;
+}
+
+.request-item {
+  border-top: 1px solid #eee;
+  padding: 15px 0;
+}
+
+.request-item:first-child {
+  border-top: none;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+.tag.green { background: #e6f4ee; color: #2f7d6b; }
+.tag.gray { background: #eee; color: #555; }
+.tag.blue { background: #e6efff; color: #3a6ee8; }
+
+.button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #e6f4ee;
+  color: #2f7d6b;
+  font-size: 13px;
+  cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">
+      <div class="logo-circle">H</div>
+      Helpful AI
+    </div>
+    <div class="nav-links">
+      <span>
+        <a href="./dashboard.html">Dashboard</a>
+    </span>
+      <span><a href="./create.html">Create Request</a></span>
+      <span><a href="./aicenter.html">AI Center</a></span>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>See what the platform intelligence is noticing.</h1>
+    <p>AI highlights unmet demand trends, high-demand issues, urgency signals, and request recommendations.</p>
+  </div>
+
+  <!-- Cards -->
+  <div class="card-row">
+    <div class="card">
+      <small>TREND PULSE</small>
+      <h3>Web Development</h3>
+      <p>Most common support area based on active community requests.</p>
+    </div>
+
+    <div class="card">
+      <small>URGENT WATCH</small>
+      <h3>1</h3>
+      <p>Requests currently flagged high priority by urgency detector.</p>
+    </div>
+
+    <div class="card">
+      <small>MENTOR POOL</small>
+      <h3>2</h3>
+      <p>Trusted helpers with strong response history and contribution signals.</p>
+    </div>
+  </div>
+
+  <!-- Requests -->
+  <div class="requests">
+    <h2>Requests needing attention</h2>
+
+    <div class="request-item">
+      <strong>Need help making my portfolio responsive before demo day</strong>
+      <p>Responsive layout issues with short deadline. Best helpers are frontend mentors comfortable with CSS grids and media queries.</p>
+      <div class="button">Web Development</div>
+    </div>
+
+    <div class="request-item">
+      <strong>Looking for Figma feedback on a volunteer event poster</strong>
+      <p>A visual design critique request where feedback on hierarchy, spacing, and messaging would create the most value.</p>
+      <div>
+        <span class="tag gray">Design</span>
+        <span class="tag blue">Medium</span>
+      </div>
+    </div>
+
+    <div class="request-item">
+      <strong>Need mock interview support for internship applications</strong>
+      <p>Career coaching request focused on confidence-building, behavioral answers, and entry-level frontend interviews.</p>
+      <div>
+        <span class="tag green">Career</span>
+        <span class="tag gray">Low</span>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

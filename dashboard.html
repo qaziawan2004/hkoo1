@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HelpHub AI Dashboard</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f2ee;
+  color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.logo-circle {
+  width: 30px;
+  height: 30px;
+  background: #2ea37c;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+}
+
+.badge {
+  background: #e8f5f0;
+  padding: 6px 10px;
+  border-radius: 14px;
+  font-size: 12px;
+  color: #2a7d64;
+}
+
+.create-btn {
+  background: #2ea37c;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 18px;
+}
+
+/* CONTAINER */
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #1e2c2b, #364b49);
+  border-radius: 18px;
+  color: white;
+  padding: 30px;
+  margin-bottom: 20px;
+}
+
+.hero small {
+  opacity: 0.7;
+}
+
+.hero h1 {
+  margin-top: 8px;
+  font-size: 28px;
+}
+
+.hero p {
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* STATS */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 15px;
+}
+
+.stat-card small {
+  color: #777;
+  font-size: 12px;
+}
+
+.stat-card h2 {
+  margin: 8px 0;
+  font-size: 22px;
+}
+
+.stat-card p {
+  font-size: 12px;
+  color: #666;
+}
+
+/* MAIN GRID */
+.main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+
+/* SECTION */
+.section-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* REQUEST CARD */
+.request-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+.request-card h4 {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.request-card p {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.tag {
+  background: #eef2f1;
+  padding: 5px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: #777;
+}
+
+.btn {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 5px 10px;
+  font-size: 11px;
+  background: #fff;
+}
+
+/* RIGHT PANEL */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 15px;
+  margin-bottom: 14px;
+}
+
+.card h4 {
+  margin-bottom: 10px;
+}
+
+.suggestion {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.label {
+  display: inline-block;
+  background: #eef2f1;
+  padding: 3px 7px;
+  border-radius: 10px;
+  font-size: 11px;
+  margin-right: 5px;
+}
+
+/* NOTIFICATIONS */
+.notification {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 8px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.status {
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.unread {
+  background: #ffe9e9;
+  color: #cc5555;
+}
+
+.read {
+  background: #e7f4ee;
+  color: #2ea37c;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">
+    <div class="logo-circle">H</div>
+    HelpHub AI
+  </div>
+
+  <div class="nav-links">
+    <a href="./dashboard.html">Dashboard</a>
+    <a href="./explore.html">Explore</a>
+    <a href="./create.html">Create Request</a>
+    <a href="./message.html">Messages</a>
+    <a href="./profile.html">Profile</a>
+    <span class="badge">
+        <a href="./notification.html">Notifications</a></span>
+    <a class="create-btn" href="#">Create Request</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <small>Dashboard</small>
+    <h1>Welcome back, Ayesha Khan.</h1>
+    <p>You have new assistance for requests, 4 messages, help recommendations, and 8 community updates.</p>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat-card">
+      <small>Trust Score</small>
+      <h2>92%</h2>
+      <p>Driven by solved requests and community support</p>
+    </div>
+
+    <div class="stat-card">
+      <small>Helping</small>
+      <h2>18</h2>
+      <p>Requests where you've helped others</p>
+    </div>
+
+    <div class="stat-card">
+      <small>Open Requests</small>
+      <h2>2</h2>
+      <p>Community requests currently waiting for your help</p>
+    </div>
+
+    <div class="stat-card">
+      <small>AI Pulse</small>
+      <h2>1 trends</h2>
+      <p>Smart insight driven by community activity</p>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <!-- LEFT -->
+    <div>
+      <h3 class="section-title">What the community needs right now</h3>
+
+      <div class="request-card">
+        <div class="label">Web Development</div>
+        <h4>Need help making my portfolio responsive before demo day</h4>
+        <p>My layout breaks on mobile and I need guidance fixing CSS issues</p>
+        <div class="tags">
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">Responsive</span>
+          <span class="tag">Portfolio</span>
+        </div>
+        <div class="footer-row">
+          <span>Raza Noor • 3 days</span>
+          <button class="btn">Open details</button>
+        </div>
+      </div>
+
+      <div class="request-card">
+        <div class="label">Design</div>
+        <h4>Looking for Figma feedback on volunteer event poster</h4>
+        <p>Need help improving layout hierarchy and typography</p>
+        <div class="tags">
+          <span class="tag">Figma</span>
+          <span class="tag">Poster</span>
+          <span class="tag">Design Review</span>
+        </div>
+        <div class="footer-row">
+          <span>Ayesha Ali • 2 days</span>
+          <button class="btn">Open details</button>
+        </div>
+      </div>
+
+      <div class="request-card">
+        <div class="label">Career</div>
+        <h4>Need mock interview support for internship applications</h4>
+        <p>Applying for frontend roles, need feedback on interview answers</p>
+        <div class="tags">
+          <span class="tag">Interview Prep</span>
+          <span class="tag">Career</span>
+          <span class="tag">Frontend</span>
+        </div>
+        <div class="footer-row">
+          <span>Sara Khan • 2 days</span>
+          <button class="btn">Open details</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div>
+
+      <div class="card">
+        <h4>AI Insight</h4>
+        <div class="suggestion">Suggested actions for you</div>
+        <div class="tags">
+          <span class="tag">Web Development</span>
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">Career</span>
+        </div>
+        <p style="font-size:12px; color:#666; margin-top:8px;">You solved similar requests earlier</p>
+      </div>
+
+      <div class="card">
+        <h4>Notifications</h4>
+
+        <div class="notification">
+          <span>New help matched to your request</span>
+          <span class="status unread">Unread</span>
+        </div>
+
+        <div class="notification">
+          <span>Your request received a new comment</span>
+          <span class="status unread">Unread</span>
+        </div>
+
+        <div class="notification">
+          <span>AI boosted your request visibility</span>
+          <span class="status read">Read</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

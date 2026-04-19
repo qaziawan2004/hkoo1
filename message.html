@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HelpHub AI - Messages</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f3f1ed;
+  color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.logo-circle {
+  width: 30px;
+  height: 30px;
+  background: #2ea37c;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+}
+
+.active {
+  background: #e6f4ef;
+  padding: 6px 12px;
+  border-radius: 14px;
+  color: #2a7d64;
+}
+
+/* CONTAINER */
+.container {
+  width: 1100px;
+  margin: 0 auto;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #1e2c2b, #3a4f4d);
+  color: white;
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+}
+
+.hero small {
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: 30px;
+  margin-top: 8px;
+}
+
+.hero p {
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+/* LEFT SIDE */
+.section-title {
+  font-size: 12px;
+  color: #7a8a87;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+
+.card h2 {
+  margin-bottom: 12px;
+}
+
+/* MESSAGE ITEM */
+.message {
+  background: #f6f7f6;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.message p {
+  font-size: 12px;
+  color: #555;
+}
+
+.time {
+  background: #dff3ec;
+  color: #2ea37c;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+/* RIGHT SIDE FORM */
+.form-group {
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 4px;
+  color: #666;
+}
+
+select, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+.send-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #2ea37c;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">
+    <div class="logo-circle">H</div>
+    HelpHub AI
+  </div>
+
+  <div class="nav-links">
+    <a href="./dashboard.html">Dashboard</a>
+    <a href="./explore.html">Explore</a>
+    <a class="active" href="./message.html">Messages</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <small>INTERACTION / MESSAGING</small>
+    <h1>Keep support moving through direct communication.</h1>
+    <p>Direct messaging helps helpers and requesters clarify follow-ups and reach solutions faster.</p>
+  </div>
+
+  <!-- GRID -->
+  <div class="grid">
+
+    <!-- LEFT -->
+    <div class="card">
+      <div class="section-title">CONVERSATION STREAM</div>
+      <h2>Recent messages</h2>
+
+      <div class="message">
+        <div class="message-header">
+          <span>Ayesha Khan — Sara Noor</span>
+          <span class="time">09:45 AM</span>
+        </div>
+        <p>I checked your portfolio layout. Share the breakpoint screenshots and I can suggest fixes.</p>
+      </div>
+
+      <div class="message">
+        <div class="message-header">
+          <span>Hassan Ali — Ayesha Khan</span>
+          <span class="time">11:10 AM</span>
+        </div>
+        <p>Your event poster concept is solid. I would tighten the CTA and reduce the background texture.</p>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="card">
+      <div class="section-title">SEND MESSAGE</div>
+      <h2>Start a conversation</h2>
+
+      <div class="form-group">
+        <label>To</label>
+        <select>
+          <option>Ayesha Khan</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Share support details, ask for files, or suggest next steps."></textarea>
+      </div>
+
+      <button class="send-btn">Send</button>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
